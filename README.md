@@ -1,41 +1,26 @@
-# Hello Flutter: week 1 starter
+# Hello Flutter: Week 1
 
-This is the starter app for week 1 of Mobile Application Development.
+**Student Name:** Ashar Nadeem
 
-This project needs Flutter 3.50.0 or newer. Use the latest stable version.
+**Assignment:** Mobile Application Development – Week 1
 
-## How to run
+## Project Description
 
-1. Connect your Android phone to your laptop with a USB cable. USB debugging must be on.
-2. Open a terminal in this folder and run these two commands:
+This is my first Flutter assignment. The application displays my name and a greeting based on the current time.
 
-   ```bash
-   flutter pub get
-   flutter run
-   ```
+## Features
 
-The first build takes several minutes. Then your phone shows "Hello, Your Name!".
+- Displays the Flutter logo.
+- Displays my name: Ashar Nadeem.
+- Shows Good morning, Good afternoon, or Good evening.
+- Uses Dart if/else conditions.
 
-## Your two tasks
+## How to Run
 
-Open `lib/main.dart`. Do `TODO 1` and `TODO 2`. The handout explains each step.
+Connect an Android phone with USB debugging enabled.
 
-## Tests
-
-Run the tests with this command:
+Run these commands in the terminal:
 
 ```bash
-flutter test
-```
-
-The five `greetingFor` tests fail until you finish `TODO 2`. This is expected. When `TODO 2` is done, the last line says "All tests passed!".
-
-## My screenshot
-
-![The app on my phone](screenshot.jpg)
-
-Replace this picture with your own. Take a screenshot of the app on your phone, name it `screenshot.jpg`, and put it in the top folder of this repository, next to this README.
-
-## AI note
-
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
+flutter pub get
+flutter run
